@@ -1,7 +1,7 @@
 ### Contents
 * [Getting started](#getting-started)<br>
 * [Stimulus selection](#stimulus-selection)<br>
-* [Preview panel](#Preview panel)<br>
+* [Preview panel](#preview-panel)<br>
 * [Image masking](#image-masking)<br>
 * [Cropping and rescaling]<br>
 * [Image analysis]<br>
