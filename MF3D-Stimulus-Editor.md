@@ -1,6 +1,7 @@
 ### Contents
 * [Getting started](#getting-started)<br>
 * [Stimulus selection](#stimulus-selection)<br>
+* [Preview panel](#Preview panel)<br>
 * [Image masking](#image-masking)<br>
 * [Cropping and rescaling]<br>
 * [Image analysis]<br>
@@ -17,9 +18,12 @@ After the MF3D R1 stimulus set has been downloaded from Figshare, the folders mu
 The parameters used to generate each image in the MF3D R1 stimulus set are provided in the accompanying spreadsheets (.csv files) - one for the expression set and another for the identity set. When the GUI is initialized it first reads these data into Matlab. 
 
 ## Stimulus selection
-The stimulus set contains 14,000 images, which is more than a single experiment is likely to need. In order to simplify the selection of a subset of the stimuli, the top panel of the GUI allows the selection by stimuli by a variety of parameters. The drop down menu at the top left allows you to select between the 'Expressions' and 'Identities' subsets, and with activate and deactivate the corresponding parameter lists. 
+The stimulus set contains 14,000 images, which is more than a single experiment is likely to need. In order to simplify the selection of a subset of the stimuli, the top panel of the GUI allows the selection by stimuli by a variety of parameters. The drop down menu at the top left allows you to select between the 'Expressions' and 'Identities' subsets, and will activate and deactivate the corresponding parameter lists. Multiple rows can be selected in each active parameter list, and the total number of images currently selected appears in the top right hand corner of the GUI.
 
 ![](https://user-images.githubusercontent.com/7523776/58993609-fe80d180-87bb-11e9-8e0f-c058aacfd92a.png)
+
+## Preview panel
+Whenever the stimulus selection is changed, the list of selected images is updated in the dropdown menu of the `Preview panel`. Selected images can be previewed by either selecting the file name in the dropdown menu, or using the slider to scroll through the selected images.
 
 ## Image masking
 Each color image in the MF3D R1 stimulus set has a corresponding label map, which can be used to mask parts of the image in order to create new variations. In the `Masking panel` of the stimulus editor GUI users can select color-coded parts of the face, body and background to toggle on or off, which will update the `Preview panel` image. Additional controls to the left of the `Masking panel` provide the following functionality:
