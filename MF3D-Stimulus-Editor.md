@@ -10,9 +10,14 @@ After the MF3D R1 stimulus set has been downloaded from Figshare, the folders mu
 The parameters used to generate each image in the MF3D R1 stimulus set are provided in the accompanying spreadsheets (.csv files) - one for the expression set and another for the identity set. When the GUI is initialized it first reads these data into Matlab. 
 
 ## Stimulus selection
-The stimulus set contains 14,000 images, which is more than a single experiment is likely to need. In order to simplify the selection of a subset of the stimuli, the top panel of the GUI allows the selection by stimuli by a variety of parameters. 
+The stimulus set contains 14,000 images, which is more than a single experiment is likely to need. In order to simplify the selection of a subset of the stimuli, the top panel of the GUI allows the selection by stimuli by a variety of parameters. The drop down menu at the top left allows you to select between the 'Expressions' and 'Identities' subsets, and with activate and deactivate the corresponding parameter lists. 
+
+![](https://user-images.githubusercontent.com/7523776/58993609-fe80d180-87bb-11e9-8e0f-c058aacfd92a.png)
 
 ## Image masking
+Each color image in the MF3D R1 stimulus set has a corresponding label map, which can be used to mask parts of the image in order to create new variations.
+
+![](https://user-images.githubusercontent.com/7523776/58993441-8b775b00-87bb-11e9-957f-ff30e3ec5f67.png)
 
 ## Cropping and rescaling
 
