@@ -4,7 +4,7 @@ This GitHub repository has been created to host code (Matlab and Python) to faci
 ---
 
 ### MF3D R1 Stimulus Set
-The macaque face 3D (MF3D) stimulus set release #1 (R1) is the first database of computer generated images of a parametrically controlled, anatomically accurate, 3D avatar of the Rhesus macaque face and head. The intended use of the database is for visual stimulation in behavioural and neuroscientific studies involving Rhesus macaque subjects. An overview of the contents of the stimulus set can be found [here](https://github.com/MonkeyGone2Heaven/MF3D/wiki/MF3D-Release), while full details of how the images were generated are available in the associated publication cited below. 
+The macaque face 3D (MF3D) stimulus set release #1 (R1) is the first database of computer generated images of a parametrically controlled, anatomically accurate, 3D avatar of the Rhesus macaque face and head. The intended use of the database is for visual stimulation in behavioural and neuroscientific studies involving Rhesus macaque subjects. An overview of the contents of the stimulus set can be found [here](https://github.com/MonkeyGone2Heaven/MF3D/wiki/MF3D-Release-%231), while full details of how the images were generated are available in the associated publication cited below. 
 
 ![](https://user-images.githubusercontent.com/7523776/58911022-ef7b2000-86e4-11e9-8a6a-ef9a44206a4e.png)
 
