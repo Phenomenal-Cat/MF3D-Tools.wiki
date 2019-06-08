@@ -2,6 +2,7 @@
 [What's in MF3D R1?](#what's-in-mf3d-r1?)<br>
 [Expression subset](#expression-subset)<br>
 [Identity subset](#identity-subset)<br>
+[Animation subset](#animation-subset)<br>
 
 ## What's in MF3D R1?
 
@@ -31,3 +32,9 @@ For the identity set, we selected a subset of head orientations (±90° azimuth 
 ![Figure C](https://user-images.githubusercontent.com/7523776/58966855-0bcc9a80-8781-11e9-868d-4effb756136d.png)
 
 **Figure 1C. Identity stimuli. i.** All head orientations rendered for each identity condition (average identity shown for illustration): 7 azimuth angles x 3 elevation angles for 21 head orientations. **ii.** Identity trajectories through face space were selected through all pairwise combinations of the first 5 principal components from the PCA (which cumulatively account for 75% of the sample variance in facial morphology), at 3 polar angles for a total of 65 unique trajectories. **iii.** Identities were rendered at eight levels of distinctiveness (±4σ from the sample mean in 0.5σ increments) along each identity trajectory (shown here for the first 5 PCs), plus the sample mean for a total of 10,941 unique colour images. 
+
+## Animation subset
+
+For studies requiring more naturalistic stimuli, we also have the ability to generate a virtually limitless number of animations that, while computationally expensive to generate, promise great flexibility for studying dynamic facial behaviour. Here we have included a small selection of short animations as a proof of concept, which are rendered at 1920 x 1080 pixels and 30 frames per second, encoded with H.264 compression and saved in .mp4 format with a black background. For each action sequence, animations are rendered from 5 different camera azimuth angles (-60, to 60° in 30° increments; equivalent to body rotations of the avatar). All animations feature identical start and end frames, which allows the possibility of stitching multiple clips together using video editing software (such as the video editor included in Blender), to produce longer, seamless movies containing various permutations of action sequences. The animations were produced by manually coding video footage of real Rhesus macaques performing facial expressions and vocalizations. 
+
+<img src="https://user-images.githubusercontent.com/7523776/59149640-ec827700-89e5-11e9-8ca9-6344e9d97c15.png" alt="Figure D"  width="600">
