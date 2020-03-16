@@ -1,7 +1,7 @@
 <img align="left" src="https://user-images.githubusercontent.com/7523776/76351398-c3c83e80-62e3-11ea-8091-65b2a4cff818.png" width="200" alt="MF3D logo"></a>
 
-### About this MF3D repository
-This GitHub repository has been created to host code (Matlab and Python) to facilitate the selection, loading, editing, analysis and saving of images and animations from the [MF3D stimulus set](https://figshare.com/projects/MF3D_Release_1_A_visual_stimulus_set_of_parametrically_controlled_CGI_macaque_faces_for_research/64544). The images and animations themselves are hosted on figshare and must be downloaded separately for this code to be of use:
+### About the MF3D Tools repository
+This GitHub repository contains code (Matlab and Python) to facilitate the selection, loading, editing, analysis and saving of images and animations from the [MF3D stimulus set](https://figshare.com/projects/MF3D_Release_1_A_visual_stimulus_set_of_parametrically_controlled_CGI_macaque_faces_for_research/64544). The images and animations themselves are hosted on figshare and must be downloaded separately for this code to be of use:
 * MF3D Expression set: https://doi.org/10.6084/m9.figshare.8226029
 * MF3D Identities set: https://doi.org/10.6084/m9.figshare.8226311
 * MF3D Animations set: https://doi.org/10.6084/m9.figshare.8226317
@@ -11,8 +11,7 @@ This GitHub repository has been created to host code (Matlab and Python) to faci
 ### Licenses
 The code in this repository is licensed under GNU General Public License [GNU GPLv3](https://choosealicense.com/licenses/gpl-3.0/#), while the media provided in the MF3D R1 stimulus set is licensed under Creative Commons [CC BY-NC 4.0](http://creativecommons.org/licenses/by-nc/4.0/).
 If you use any content from the stimulus set in your research, we ask that you cite the following publication:
-
-[Murphy AP & Leopold DA (2019). A parameterized digital 3D model of the Rhesus macaque face for investigating the visual processing of social cues. _J.Neurosci.Methods._ ](https://doi.org/10.1016/j.jneumeth.2019.06.001)
+> [**Murphy AP & Leopold DA (2019)**. A parameterized digital 3D model of the Rhesus macaque face for investigating the visual processing of social cues. _J.Neurosci.Methods_, 324: 108309. DOI: 10.1016/j.jneumeth.2019.06.001](https://doi.org/10.1016/j.jneumeth.2019.06.001)
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons Attribution-NonCommercial 4.0 International License</a>.
 
